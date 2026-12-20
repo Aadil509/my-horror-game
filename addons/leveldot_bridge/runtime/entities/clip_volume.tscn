@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dypjxj6k8uqqu"]
+
+[ext_resource type="Script" uid="uid://b4305vsscs7ya" path="res://addons/leveldot_bridge/runtime/entities/clip_volume.gd" id="1"]
+
+[node name="Clip Volume" type="Node3D" unique_id=152142327]
+script = ExtResource("1")

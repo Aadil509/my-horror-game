@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://216m6k723bpn"]
+
+[ext_resource type="Script" uid="uid://ci4yk3uum451w" path="res://addons/leveldot_bridge/runtime/entities/fog_volume.gd" id="1"]
+
+[node name="Fog Volume" type="Node3D" unique_id=643940620]
+script = ExtResource("1")

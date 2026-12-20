@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dfayttop3a6r5"]
+
+[ext_resource type="Script" uid="uid://80joeloj4smy" path="res://item_pickup.gd" id="1_hpx0b"]
+[ext_resource type="PackedScene" uid="uid://cw2b61ckf4f5j" path="res://pickups/psx_low_poly_axe.glb" id="1_im1t2"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_1vivr"]
+radius = 0.625267
+
+[node name="ItemPickup" type="Area3D" unique_id=544043090]
+script = ExtResource("1_hpx0b")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1727244434]
+shape = SubResource("SphereShape3D_1vivr")
+
+[node name="Axe" parent="." unique_id=2138784486 instance=ExtResource("1_im1t2")]

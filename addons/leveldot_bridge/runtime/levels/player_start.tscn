@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://b2xgouksvebj7"]
+
+[ext_resource type="Script" uid="uid://br8q4i3di5aj0" path="res://addons/leveldot_bridge/runtime/levels/player_start.gd" id="1"]
+
+[node name="Player Start" type="Node3D" unique_id=789903000]
+script = ExtResource("1")

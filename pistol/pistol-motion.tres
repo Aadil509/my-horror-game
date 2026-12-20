@@ -1,0 +1,28 @@
+[gd_resource type="AnimationNodeBlendSpace2D" format=3 uid="uid://c4mq1xfeo558n"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_djsaq"]
+animation = &"pistol/Pistol-back"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_tej25"]
+animation = &"pistol/Pistol-strafe-1"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_k3avr"]
+animation = &"pistol/Pistol-strafe-2"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_xks21"]
+animation = &"pistol/pistol-run"
+
+[resource]
+blend_point_0/node = SubResource("AnimationNodeAnimation_djsaq")
+blend_point_0/pos = Vector2(0, -1)
+blend_point_0/name = &"pistol_Pistol-back"
+blend_point_1/node = SubResource("AnimationNodeAnimation_tej25")
+blend_point_1/pos = Vector2(-1, 0)
+blend_point_1/name = &"pistol_Pistol-strafe-1"
+blend_point_2/node = SubResource("AnimationNodeAnimation_k3avr")
+blend_point_2/pos = Vector2(1, 0)
+blend_point_2/name = &"pistol_Pistol-strafe-2"
+blend_point_3/node = SubResource("AnimationNodeAnimation_xks21")
+blend_point_3/pos = Vector2(0, 1)
+blend_point_3/name = &"pistol_pistol-run"
+triangles = PackedInt32Array(0, 1, 2, 1, 2, 3)

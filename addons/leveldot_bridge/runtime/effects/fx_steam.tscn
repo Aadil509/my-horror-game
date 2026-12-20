@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c7ml2omh1lp0g"]
+
+[ext_resource type="Script" uid="uid://ps2libyyg42m" path="res://addons/leveldot_bridge/runtime/effects/leveldot_effect.gd" id="1"]
+
+[node name="Steam" type="Node3D" unique_id=938017754]
+script = ExtResource("1")
+preset = "steam"

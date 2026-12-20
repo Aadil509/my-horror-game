@@ -1,0 +1,4 @@
+[gd_resource type="AnimationNodeAnimation" format=3 uid="uid://c5em6yaxvqtid"]
+
+[resource]
+animation = &"combat/Melee-attack"

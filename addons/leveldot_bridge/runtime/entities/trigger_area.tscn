@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cxgfqp0t7ajvf"]
+
+[ext_resource type="Script" uid="uid://b8wq34vbrorv" path="res://addons/leveldot_bridge/runtime/entities/trigger_area.gd" id="1"]
+
+[node name="Trigger Area" type="Node3D" unique_id=2117238826]
+script = ExtResource("1")

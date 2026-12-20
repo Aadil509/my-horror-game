@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://t4fagk146wam"]
+
+[ext_resource type="Script" uid="uid://ps2libyyg42m" path="res://addons/leveldot_bridge/runtime/effects/leveldot_effect.gd" id="1"]
+
+[node name="Ground Fog" type="Node3D" unique_id=1258047339]
+script = ExtResource("1")
+preset = "ground_fog"

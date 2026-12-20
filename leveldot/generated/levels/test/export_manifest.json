@@ -1,0 +1,12 @@
+{
+  "artifact_hashes": {"level.json":"sha256:3e61f6c9ccc86c7a73683d5b2c6fd451932ee52604cc404e9d9fc6df17c9cd50","world.glb":"sha256:9e777e60e664236488b7b5b1c3e57ff00a1c24d481ac85c5277e5f92d91f0ed8"},
+  "engine": "4.7.1-stable (official)",
+  "export_schema_version": "3.5.0",
+  "generator": "leveldot-editor",
+  "generator_version": "0.220.0",
+  "owned_files": {"level.json":"3e61f6c9ccc86c7a73683d5b2c6fd451932ee52604cc404e9d9fc6df17c9cd50","world.glb":"9e777e60e664236488b7b5b1c3e57ff00a1c24d481ac85c5277e5f92d91f0ed8"},
+  "source": {"level_name":"test","project_path":"../../../../../test.leveldot"},
+  "source_format_version": "1.14.0",
+  "source_project_id": "c7494278-1b45-4216-9b99-68fa7e9a72db",
+  "source_scene_id": "9e3f9460-b0a7-4748-8281-8c9384b2a567"
+}

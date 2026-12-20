@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://dx86bwe3q414i"]
+
+[ext_resource type="Script" uid="uid://dux7465xx6my5" path="res://inventory_ui.gd" id="1_f5ndc"]
+
+[node name="InventoryUI" type="Control" unique_id=1027418209]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_f5ndc")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1047964109]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Panel" type="Panel" parent="." unique_id=105966531]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="GridContainer" type="GridContainer" parent="Panel" unique_id=622479502]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/v_separation = 6
+
+[node name="HealthTitle" type="Label" parent="Panel" unique_id=773988164]
+layout_mode = 0
+offset_left = 946.0
+offset_top = 41.0
+offset_right = 1067.0
+offset_bottom = 64.0
+text = "PLAYER STATUS"
+
+[node name="HealthText" type="Label" parent="Panel" unique_id=1705162414]
+layout_mode = 0
+offset_left = 962.0
+offset_top = 75.0
+offset_right = 1058.0
+offset_bottom = 98.0
+text = "100 / 100 HP"
+
+[node name="HealthBar" type="ProgressBar" parent="Panel" unique_id=2069016692]
+custom_minimum_size = Vector2(250, 20)
+layout_mode = 0
+offset_left = 889.0
+offset_top = 108.0
+offset_right = 1139.0
+offset_bottom = 135.0
+value = 100.0

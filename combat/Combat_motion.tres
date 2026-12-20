@@ -1,0 +1,30 @@
+[gd_resource type="AnimationNodeBlendSpace2D" format=3 uid="uid://bjua32x2plg2b"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_kh1b4"]
+animation = &"combat/combat-walk-forward"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_wlq1f"]
+animation = &"combat/combat-walk-back"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_7t4y0"]
+animation = &"combat/combat-walk-right"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_86rat"]
+animation = &"combat/combat-walk-left"
+
+[resource]
+resource_local_to_scene = true
+min_space = Vector2(-1.01, -1)
+blend_point_0/node = SubResource("AnimationNodeAnimation_kh1b4")
+blend_point_0/pos = Vector2(0, 1)
+blend_point_0/name = &"combat_combat-walk-forward"
+blend_point_1/node = SubResource("AnimationNodeAnimation_wlq1f")
+blend_point_1/pos = Vector2(0, -1)
+blend_point_1/name = &"combat_combat-walk-back"
+blend_point_2/node = SubResource("AnimationNodeAnimation_7t4y0")
+blend_point_2/pos = Vector2(1, 0)
+blend_point_2/name = &"combat_combat-walk-right"
+blend_point_3/node = SubResource("AnimationNodeAnimation_86rat")
+blend_point_3/pos = Vector2(-1, 0)
+blend_point_3/name = &"combat_combat-walk-left"
+triangles = PackedInt32Array(0, 1, 2, 0, 1, 3)

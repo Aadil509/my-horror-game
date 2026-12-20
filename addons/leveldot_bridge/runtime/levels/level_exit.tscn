@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://basdt8ulgjr4s"]
+
+[ext_resource type="Script" uid="uid://ddlg8ha88cp30" path="res://addons/leveldot_bridge/runtime/levels/level_exit.gd" id="1"]
+
+[node name="Level Exit" type="Node3D" unique_id=2092306681]
+script = ExtResource("1")

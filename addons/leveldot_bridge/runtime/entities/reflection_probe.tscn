@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dh6ut2xnqocjv"]
+
+[ext_resource type="Script" uid="uid://cnq144yygygq1" path="res://addons/leveldot_bridge/runtime/entities/reflection_probe.gd" id="1"]
+
+[node name="Reflection Probe" type="Node3D" unique_id=143757207]
+script = ExtResource("1")

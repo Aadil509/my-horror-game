@@ -1,0 +1,28 @@
+{
+  "coordinate_system": "right_handed_y_up",
+  "entities": [],
+  "event_links": [],
+  "export_schema_version": "3.5.0",
+  "flags": [],
+  "glb": "world.glb",
+  "glb_root_node": "Leveldot_World",
+  "materials": [
+    {"id":"43fc52cc-4c36-4ab7-869e-9490a2946bb6","name":"Blockout 6 (green)","path":"assets/textures/blockout_6.png"}
+  ],
+  "object_id_extras_key": "leveldot_object_id",
+  "objects": [
+    {
+      "collision_policy": "generated_static",
+      "glb_node": "Leveldot_Plane_001__af0d6620",
+      "id": "af0d6620-fb6b-4834-8039-4401b428980e",
+      "kind": "geometry",
+      "name": "Plane_001",
+      "transform": {"position":[1,0,0],"rotation_quaternion":[0,0,0,1],"scale":[1,1,1]}
+    }
+  ],
+  "project_name": "test",
+  "signals": [],
+  "source_project_id": "c7494278-1b45-4216-9b99-68fa7e9a72db",
+  "source_scene_id": "9e3f9460-b0a7-4748-8281-8c9384b2a567",
+  "units": "meters"
+}

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://r88lt0f3n0af"]
+
+[ext_resource type="Script" uid="uid://dqkyf1mtsxycq" path="res://addons/leveldot_bridge/runtime/entities/marker.gd" id="1"]
+
+[node name="Marker" type="Node3D" unique_id=1913203872]
+script = ExtResource("1")

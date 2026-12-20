@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://pt2ovsotxoef"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qyd7g"]
+albedo_color = Color(0.8230042, 0.42351472, 0.37440586, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1vivr"]
+material = SubResource("StandardMaterial3D_qyd7g")
+size = Vector3(1, 2, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1vivr"]
+size = Vector3(1, 2, 1)
+
+[node name="Enemies" type="Node3D" unique_id=1279031119 groups=["enemy"]]
+
+[node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=2084024107]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D" unique_id=1715163093]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("BoxMesh_1vivr")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="CharacterBody3D" unique_id=378674200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+shape = SubResource("BoxShape3D_1vivr")

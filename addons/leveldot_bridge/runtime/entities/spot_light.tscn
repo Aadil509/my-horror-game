@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://8jehaeninqju"]
+
+[ext_resource type="Script" uid="uid://bl31ejmpr1pub" path="res://addons/leveldot_bridge/runtime/entities/spot_light.gd" id="1"]
+
+[node name="Spot Light" type="Node3D" unique_id=1988565075]
+script = ExtResource("1")

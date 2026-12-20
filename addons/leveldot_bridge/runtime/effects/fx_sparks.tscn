@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://br3tp3tgy3aky"]
+
+[ext_resource type="Script" uid="uid://ps2libyyg42m" path="res://addons/leveldot_bridge/runtime/effects/leveldot_effect.gd" id="1"]
+
+[node name="Sparks" type="Node3D" unique_id=898455414]
+script = ExtResource("1")
+preset = "sparks"

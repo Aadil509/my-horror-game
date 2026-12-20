@@ -1,0 +1,234 @@
+[gd_scene format=3 uid="uid://c3o8cjtth01gs"]
+
+[ext_resource type="Script" uid="uid://80joeloj4smy" path="res://item_pickup.gd" id="4_fos0i"]
+[ext_resource type="PackedScene" uid="uid://cw2b61ckf4f5j" path="res://pickups/psx_low_poly_axe.glb" id="4_lgr22"]
+[ext_resource type="PackedScene" uid="uid://cb6tp7cjf20x5" path="res://pickups/syringe.glb" id="5_3dxm6"]
+[ext_resource type="PackedScene" uid="uid://djtnrbh762lxk" path="res://pickups/first_aid_kit_box_first_aid.glb" id="6_3dxm6"]
+[ext_resource type="PackedScene" uid="uid://cklr8r120hx7v" path="res://pistol/pistol.glb" id="7_03owx"]
+[ext_resource type="PackedScene" uid="uid://dx86bwe3q414i" path="res://inventory_ui.tscn" id="7_lgr22"]
+[ext_resource type="PackedScene" uid="uid://pt2ovsotxoef" path="res://enemies/enemies.tscn" id="8_trn2v"]
+[ext_resource type="Script" uid="uid://b51e2evxk4yxg" path="res://enemies/enemies.gd" id="8_wkp8b"]
+[ext_resource type="PackedScene" uid="uid://dq0n68qn8bn04" path="res://hero.tscn" id="9_03owx"]
+[ext_resource type="PackedScene" uid="uid://c3654bex8rg0t" path="res://leveldot/levels/test.tscn" id="10_wkp8b"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_a202f"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_noarx"]
+sky_material = SubResource("ProceduralSkyMaterial_a202f")
+
+[sub_resource type="Environment" id="Environment_a0tk4"]
+background_mode = 2
+sky = SubResource("Sky_noarx")
+glow_enabled = true
+
+[sub_resource type="BoxMesh" id="BoxMesh_v5gy4"]
+size = Vector3(9.685669, 5.0809326, 1)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_a202f"]
+data = PackedVector3Array(-4.8427997, 2.5405, 0.5, 4.8427997, 2.5405, 0.5, -4.8427997, -2.5405, 0.5, 4.8427997, 2.5405, 0.5, 4.8427997, -2.5405, 0.5, -4.8427997, -2.5405, 0.5, 4.8427997, 2.5405, -0.5, -4.8427997, 2.5405, -0.5, 4.8427997, -2.5405, -0.5, -4.8427997, 2.5405, -0.5, -4.8427997, -2.5405, -0.5, 4.8427997, -2.5405, -0.5, 4.8427997, 2.5405, 0.5, 4.8427997, 2.5405, -0.5, 4.8427997, -2.5405, 0.5, 4.8427997, 2.5405, -0.5, 4.8427997, -2.5405, -0.5, 4.8427997, -2.5405, 0.5, -4.8427997, 2.5405, -0.5, -4.8427997, 2.5405, 0.5, -4.8427997, -2.5405, -0.5, -4.8427997, 2.5405, 0.5, -4.8427997, -2.5405, 0.5, -4.8427997, -2.5405, -0.5, 4.8427997, 2.5405, 0.5, -4.8427997, 2.5405, 0.5, 4.8427997, 2.5405, -0.5, -4.8427997, 2.5405, 0.5, -4.8427997, 2.5405, -0.5, 4.8427997, 2.5405, -0.5, -4.8427997, -2.5405, 0.5, 4.8427997, -2.5405, 0.5, -4.8427997, -2.5405, -0.5, 4.8427997, -2.5405, 0.5, 4.8427997, -2.5405, -0.5, -4.8427997, -2.5405, -0.5)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v5gy4"]
+albedo_color = Color(0.2296125, 0.2224263, 0.24720415, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8vrlf"]
+material = SubResource("StandardMaterial3D_v5gy4")
+size = Vector3(3, 1, 1)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_noarx"]
+data = PackedVector3Array(-1.5, 0.5, 0.5, 1.5, 0.5, 0.5, -1.5, -0.5, 0.5, 1.5, 0.5, 0.5, 1.5, -0.5, 0.5, -1.5, -0.5, 0.5, 1.5, 0.5, -0.5, -1.5, 0.5, -0.5, 1.5, -0.5, -0.5, -1.5, 0.5, -0.5, -1.5, -0.5, -0.5, 1.5, -0.5, -0.5, 1.5, 0.5, 0.5, 1.5, 0.5, -0.5, 1.5, -0.5, 0.5, 1.5, 0.5, -0.5, 1.5, -0.5, -0.5, 1.5, -0.5, 0.5, -1.5, 0.5, -0.5, -1.5, 0.5, 0.5, -1.5, -0.5, -0.5, -1.5, 0.5, 0.5, -1.5, -0.5, 0.5, -1.5, -0.5, -0.5, 1.5, 0.5, 0.5, -1.5, 0.5, 0.5, 1.5, 0.5, -0.5, -1.5, 0.5, 0.5, -1.5, 0.5, -0.5, 1.5, 0.5, -0.5, -1.5, -0.5, 0.5, 1.5, -0.5, 0.5, -1.5, -0.5, -0.5, 1.5, -0.5, 0.5, 1.5, -0.5, -0.5, -1.5, -0.5, -0.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_1vivr"]
+size = Vector3(9.690979, 1, 8.766174)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_a0tk4"]
+data = PackedVector3Array(-4.8455, 0.5, 4.3831, 4.8455, 0.5, 4.3831, -4.8455, -0.5, 4.3831, 4.8455, 0.5, 4.3831, 4.8455, -0.5, 4.3831, -4.8455, -0.5, 4.3831, 4.8455, 0.5, -4.3831, -4.8455, 0.5, -4.3831, 4.8455, -0.5, -4.3831, -4.8455, 0.5, -4.3831, -4.8455, -0.5, -4.3831, 4.8455, -0.5, -4.3831, 4.8455, 0.5, 4.3831, 4.8455, 0.5, -4.3831, 4.8455, -0.5, 4.3831, 4.8455, 0.5, -4.3831, 4.8455, -0.5, -4.3831, 4.8455, -0.5, 4.3831, -4.8455, 0.5, -4.3831, -4.8455, 0.5, 4.3831, -4.8455, -0.5, -4.3831, -4.8455, 0.5, 4.3831, -4.8455, -0.5, 4.3831, -4.8455, -0.5, -4.3831, 4.8455, 0.5, 4.3831, -4.8455, 0.5, 4.3831, 4.8455, 0.5, -4.3831, -4.8455, 0.5, 4.3831, -4.8455, 0.5, -4.3831, 4.8455, 0.5, -4.3831, -4.8455, -0.5, 4.3831, 4.8455, -0.5, 4.3831, -4.8455, -0.5, -4.3831, 4.8455, -0.5, 4.3831, 4.8455, -0.5, -4.3831, -4.8455, -0.5, -4.3831)
+
+[sub_resource type="BoxMesh" id="BoxMesh_qbdty"]
+size = Vector3(1, 5.144165, 9.706787)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_r3fl7"]
+data = PackedVector3Array(-0.5, 2.5721, 4.8533998, 0.5, 2.5721, 4.8533998, -0.5, -2.5721, 4.8533998, 0.5, 2.5721, 4.8533998, 0.5, -2.5721, 4.8533998, -0.5, -2.5721, 4.8533998, 0.5, 2.5721, -4.8533998, -0.5, 2.5721, -4.8533998, 0.5, -2.5721, -4.8533998, -0.5, 2.5721, -4.8533998, -0.5, -2.5721, -4.8533998, 0.5, -2.5721, -4.8533998, 0.5, 2.5721, 4.8533998, 0.5, 2.5721, -4.8533998, 0.5, -2.5721, 4.8533998, 0.5, 2.5721, -4.8533998, 0.5, -2.5721, -4.8533998, 0.5, -2.5721, 4.8533998, -0.5, 2.5721, -4.8533998, -0.5, 2.5721, 4.8533998, -0.5, -2.5721, -4.8533998, -0.5, 2.5721, 4.8533998, -0.5, -2.5721, 4.8533998, -0.5, -2.5721, -4.8533998, 0.5, 2.5721, 4.8533998, -0.5, 2.5721, 4.8533998, 0.5, 2.5721, -4.8533998, -0.5, 2.5721, 4.8533998, -0.5, 2.5721, -4.8533998, 0.5, 2.5721, -4.8533998, -0.5, -2.5721, 4.8533998, 0.5, -2.5721, 4.8533998, -0.5, -2.5721, -4.8533998, 0.5, -2.5721, 4.8533998, 0.5, -2.5721, -4.8533998, -0.5, -2.5721, -4.8533998)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_jka67"]
+data = PackedVector3Array(-4.8427997, 2.5405, 0.5, 4.8427997, 2.5405, 0.5, -4.8427997, -2.5405, 0.5, 4.8427997, 2.5405, 0.5, 4.8427997, -2.5405, 0.5, -4.8427997, -2.5405, 0.5, 4.8427997, 2.5405, -0.5, -4.8427997, 2.5405, -0.5, 4.8427997, -2.5405, -0.5, -4.8427997, 2.5405, -0.5, -4.8427997, -2.5405, -0.5, 4.8427997, -2.5405, -0.5, 4.8427997, 2.5405, 0.5, 4.8427997, 2.5405, -0.5, 4.8427997, -2.5405, 0.5, 4.8427997, 2.5405, -0.5, 4.8427997, -2.5405, -0.5, 4.8427997, -2.5405, 0.5, -4.8427997, 2.5405, -0.5, -4.8427997, 2.5405, 0.5, -4.8427997, -2.5405, -0.5, -4.8427997, 2.5405, 0.5, -4.8427997, -2.5405, 0.5, -4.8427997, -2.5405, -0.5, 4.8427997, 2.5405, 0.5, -4.8427997, 2.5405, 0.5, 4.8427997, 2.5405, -0.5, -4.8427997, 2.5405, 0.5, -4.8427997, 2.5405, -0.5, 4.8427997, 2.5405, -0.5, -4.8427997, -2.5405, 0.5, 4.8427997, -2.5405, 0.5, -4.8427997, -2.5405, -0.5, 4.8427997, -2.5405, 0.5, 4.8427997, -2.5405, -0.5, -4.8427997, -2.5405, -0.5)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_1vivr"]
+radius = 0.625267
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_trn2v"]
+radius = 0.625267
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_8vrlf"]
+
+[sub_resource type="Animation" id="Animation_20pc6"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-5.021021, 1.4470873, 7.0983677)]
+}
+
+[sub_resource type="Animation" id="Animation_5vvyt"]
+resource_name = "new_animation"
+length = 2.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1, 2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(-5.021021, 1.4470873, 7.0983677), Vector3(-5.021021, 4.4269495, 7.0983677), Vector3(-5.021021, 1.4470873, 7.0983677)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_c6i3y"]
+_data = {
+&"RESET": SubResource("Animation_20pc6"),
+&"new_animation": SubResource("Animation_5vvyt")
+}
+
+[node name="Main" type="Node3D" unique_id=143094289]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=2105512825]
+environment = SubResource("Environment_a0tk4")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2007350836]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Platforms" type="Node3D" parent="." unique_id=575343444]
+visible = false
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="Platforms" unique_id=961725032]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5518913, 2.0404663, 8.676569)
+mesh = SubResource("BoxMesh_v5gy4")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Platforms/MeshInstance3D5" unique_id=789850730]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Platforms/MeshInstance3D5/StaticBody3D" unique_id=1584120428]
+shape = SubResource("ConcavePolygonShape3D_a202f")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Platforms" unique_id=1619549051]
+transform = Transform3D(5, 0, 0, 0, 1, 0, 0, 0, 20, -4.8282166, 0, 0)
+mesh = SubResource("BoxMesh_8vrlf")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Platforms/MeshInstance3D" unique_id=206321830]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Platforms/MeshInstance3D/StaticBody3D" unique_id=346836391]
+shape = SubResource("ConcavePolygonShape3D_noarx")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Platforms" unique_id=1864440290]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.4832525, 0, 3.8830872)
+mesh = SubResource("BoxMesh_1vivr")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Platforms/MeshInstance3D2" unique_id=1711938325]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Platforms/MeshInstance3D2/StaticBody3D" unique_id=494484099]
+shape = SubResource("ConcavePolygonShape3D_a0tk4")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Platforms" unique_id=554411934]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.4832525, 4.1972394, 3.8830872)
+mesh = SubResource("BoxMesh_1vivr")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Platforms" unique_id=1937455587]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.898554, 2.0720825, 3.9381104)
+mesh = SubResource("BoxMesh_qbdty")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Platforms/MeshInstance3D3" unique_id=1663233078]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Platforms/MeshInstance3D3/StaticBody3D" unique_id=1144647812]
+shape = SubResource("ConcavePolygonShape3D_r3fl7")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="Platforms" unique_id=253032229]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5518913, 2.0404663, -0.89030075)
+mesh = SubResource("BoxMesh_v5gy4")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Platforms/MeshInstance3D6" unique_id=108594587]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Platforms/MeshInstance3D6/StaticBody3D" unique_id=813430864]
+shape = SubResource("ConcavePolygonShape3D_jka67")
+
+[node name="Collectibles" type="Node3D" parent="." unique_id=1366518396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.559885, 0, 0)
+
+[node name="Axe" type="Area3D" parent="Collectibles" unique_id=544043090 groups=["interactable"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.14608, 1.8757527, 0)
+script = ExtResource("4_fos0i")
+item_type = "weapon"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Collectibles/Axe" unique_id=1727244434]
+shape = SubResource("SphereShape3D_1vivr")
+
+[node name="Axe" parent="Collectibles/Axe" unique_id=2138784486 instance=ExtResource("4_lgr22")]
+
+[node name="syringe" type="Area3D" parent="Collectibles" unique_id=1843405678 groups=["interactable"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.322012, 1.9262462, 4.7473645)
+script = ExtResource("4_fos0i")
+item_name = "Syringe"
+item_type = "healing"
+heal_amount = 25.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Collectibles/syringe" unique_id=1730386538]
+shape = SubResource("SphereShape3D_trn2v")
+
+[node name="Sketchfab_Scene" parent="Collectibles/syringe" unique_id=1494531729 instance=ExtResource("5_3dxm6")]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, 0, 0, 0)
+
+[node name="First Aid Kit" type="Area3D" parent="Collectibles" unique_id=1597678294 groups=["interactable"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.1018677, 1.8349113, 4.1201067)
+script = ExtResource("4_fos0i")
+item_name = "First Aid Kit"
+item_type = "healing"
+heal_amount = 50.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Collectibles/First Aid Kit" unique_id=2136824558]
+shape = SubResource("SphereShape3D_trn2v")
+
+[node name="Sketchfab_Scene" parent="Collectibles/First Aid Kit" unique_id=773554891 instance=ExtResource("6_3dxm6")]
+transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, -0.5945473, -0.13989949, 0)
+
+[node name="Pistol" type="Area3D" parent="Collectibles" unique_id=697013271 groups=["interactable"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.22668707, 0)
+script = ExtResource("4_fos0i")
+item_name = "Pistol"
+item_type = "weapon"
+
+[node name="Sketchfab_Scene" parent="Collectibles/Pistol" unique_id=1587522306 instance=ExtResource("7_03owx")]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, -2.6116056, 1.96611, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Collectibles/Pistol" unique_id=518650279]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.612, 1.966, 0)
+shape = SubResource("SphereShape3D_8vrlf")
+
+[node name="InventoryUI" parent="." unique_id=1027418209 instance=ExtResource("7_lgr22")]
+
+[node name="Enemies" type="Node3D" parent="." unique_id=1509474643 groups=["enemy"]]
+
+[node name="Enemies" parent="Enemies" unique_id=1279031119 instance=ExtResource("8_trn2v")]
+transform = Transform3D(0.87686443, 0, 0.48073772, 0, 1, 0, -0.48073772, 0, 0.87686443, -5.021021, 1.4470873, 7.0983677)
+script = ExtResource("8_wkp8b")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Enemies/Enemies" unique_id=1765911515]
+libraries/ = SubResource("AnimationLibrary_c6i3y")
+
+[node name="Enemies2" parent="Enemies" unique_id=880572652 instance=ExtResource("8_trn2v")]
+transform = Transform3D(0.87686443, 0, 0.48073772, 0, 1, 0, -0.48073772, 0, 0.87686443, -10.022468, 1.4470873, 7.0575213)
+
+[node name="Test" parent="." unique_id=1691164460 instance=ExtResource("10_wkp8b")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.931198, 0.7920971, 3.8473954)
+
+[node name="Hero" parent="." unique_id=1277049388 groups=["interactable"] instance=ExtResource("9_03owx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.833398, 0.8038604, 1.2717136)

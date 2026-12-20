@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://c3654bex8rg0t"]
+
+[ext_resource type="PackedScene" uid="uid://mxqlv8ibu1bm" path="res://leveldot/generated/levels/test/generated_world.tscn" id="1_af7u8"]
+
+[node name="Test" type="Node3D" unique_id=1691164460]
+
+[node name="World" parent="." unique_id=2103768012 instance=ExtResource("1_af7u8")]
+metadata/leveldot_collision_sha256 = "39715eae7393879ab2161bee5fcd94c5485450345b4672388b58fd415f9aa14c"
+metadata/leveldot_scene_content = {
+".": PackedStringArray("editor_description", "metadata/leveldot_generated", "metadata/leveldot_collision_sha256"),
+"LeveldotIndex": PackedStringArray("script", "metadata/leveldot_export_schema_version", "metadata/leveldot_source_project_id", "metadata/leveldot_level_name", "metadata/leveldot_source_scene_id", "metadata/leveldot_level_sha256", "metadata/leveldot_objects", "metadata/leveldot_event_links", "metadata/leveldot_registry"),
+"Leveldot_Anchors": PackedStringArray(),
+"Leveldot_Anchors/Leveldot_obj_4f9d8dc9-f124-47b3-aa5d-073616e966be": PackedStringArray("metadata/leveldot_object_id"),
+"Leveldot_Anchors/Leveldot_obj_b303bd35-1e8a-4955-be0c-ab5af3b970c5": PackedStringArray("transform", "metadata/leveldot_object_id"),
+"Leveldot_Anchors/Leveldot_obj_b6968eed-4ba8-4201-99ff-94475673deb3": PackedStringArray("transform", "metadata/leveldot_object_id"),
+"Leveldot_Anchors/Leveldot_obj_f3d3387c-e859-4473-bb2d-aaa0e02ef344": PackedStringArray("transform", "metadata/leveldot_object_id"),
+"Leveldot_Collision": PackedStringArray(),
+"Leveldot_Entities": PackedStringArray(),
+"Leveldot_Geometry": PackedStringArray()
+}

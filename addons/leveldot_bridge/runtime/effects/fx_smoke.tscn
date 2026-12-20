@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c8hgaji7kxk6f"]
+
+[ext_resource type="Script" uid="uid://ps2libyyg42m" path="res://addons/leveldot_bridge/runtime/effects/leveldot_effect.gd" id="1"]
+
+[node name="Smoke" type="Node3D" unique_id=629445352]
+script = ExtResource("1")

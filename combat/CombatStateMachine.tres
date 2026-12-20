@@ -1,0 +1,137 @@
+[gd_resource type="AnimationNodeStateMachine" format=3 uid="uid://c3egv25t21rde"]
+
+[ext_resource type="AnimationNodeBlendSpace1D" uid="uid://b7igyejlko51r" path="res://new_animation_node_blend_space_1d.tres" id="1_p21fg"]
+[ext_resource type="AnimationNodeBlendSpace2D" uid="uid://c4mq1xfeo558n" path="res://pistol/pistol-motion.tres" id="2_ywgs7"]
+[ext_resource type="AnimationNodeBlendSpace2D" uid="uid://bjua32x2plg2b" path="res://combat/Combat_motion.tres" id="3_ywgs7"]
+[ext_resource type="AnimationNodeAnimation" uid="uid://c5em6yaxvqtid" path="res://combat/combat_standing_melee.tres" id="4_fxmr2"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_fo5kd"]
+animation = &"combat/Melee-attack"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_p21fg"]
+animation = &"combat/combat-walk-forward"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_7x6xs"]
+animation = &"combat/combat-walk-back"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ywgs7"]
+animation = &"combat/combat-walk-right"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_fxmr2"]
+animation = &"combat/combat-walk-left"
+
+[sub_resource type="AnimationNodeBlendSpace2D" id="AnimationNodeBlendSpace2D_fo5kd"]
+resource_local_to_scene = true
+blend_point_0/node = SubResource("AnimationNodeAnimation_p21fg")
+blend_point_0/pos = Vector2(0, 1)
+blend_point_0/name = &"combat_combat-walk-forward"
+blend_point_1/node = SubResource("AnimationNodeAnimation_7x6xs")
+blend_point_1/pos = Vector2(0, -1)
+blend_point_1/name = &"combat_combat-walk-back"
+blend_point_2/node = SubResource("AnimationNodeAnimation_ywgs7")
+blend_point_2/pos = Vector2(1, 0)
+blend_point_2/name = &"combat_combat-walk-right"
+blend_point_3/node = SubResource("AnimationNodeAnimation_fxmr2")
+blend_point_3/pos = Vector2(-1, 0)
+blend_point_3/name = &"combat_combat-walk-left"
+triangles = PackedInt32Array(0, 1, 2, 0, 1, 3)
+
+[sub_resource type="AnimationNodeOneShot" id="AnimationNodeOneShot_n33db"]
+filter_enabled = true
+filters = ["Skeleton3D:mixamorig9_Head", "Skeleton3D:mixamorig9_Hips", "Skeleton3D:mixamorig9_LeftArm", "Skeleton3D:mixamorig9_LeftForeArm", "Skeleton3D:mixamorig9_LeftHand", "Skeleton3D:mixamorig9_LeftHandIndex1", "Skeleton3D:mixamorig9_LeftHandIndex2", "Skeleton3D:mixamorig9_LeftHandIndex3", "Skeleton3D:mixamorig9_LeftHandMiddle1", "Skeleton3D:mixamorig9_LeftHandMiddle2", "Skeleton3D:mixamorig9_LeftHandMiddle3", "Skeleton3D:mixamorig9_LeftHandPinky1", "Skeleton3D:mixamorig9_LeftHandPinky2", "Skeleton3D:mixamorig9_LeftHandPinky3", "Skeleton3D:mixamorig9_LeftHandRing1", "Skeleton3D:mixamorig9_LeftHandRing2", "Skeleton3D:mixamorig9_LeftHandRing3", "Skeleton3D:mixamorig9_LeftHandThumb1", "Skeleton3D:mixamorig9_LeftHandThumb2", "Skeleton3D:mixamorig9_LeftHandThumb3", "Skeleton3D:mixamorig9_LeftShoulder", "Skeleton3D:mixamorig9_Neck", "Skeleton3D:mixamorig9_RightArm", "Skeleton3D:mixamorig9_RightForeArm", "Skeleton3D:mixamorig9_RightHand", "Skeleton3D:mixamorig9_RightHandIndex1", "Skeleton3D:mixamorig9_RightHandIndex2", "Skeleton3D:mixamorig9_RightHandIndex3", "Skeleton3D:mixamorig9_RightHandMiddle1", "Skeleton3D:mixamorig9_RightHandMiddle2", "Skeleton3D:mixamorig9_RightHandMiddle3", "Skeleton3D:mixamorig9_RightHandPinky1", "Skeleton3D:mixamorig9_RightHandPinky2", "Skeleton3D:mixamorig9_RightHandPinky3", "Skeleton3D:mixamorig9_RightHandRing1", "Skeleton3D:mixamorig9_RightHandRing2", "Skeleton3D:mixamorig9_RightHandRing3", "Skeleton3D:mixamorig9_RightHandThumb1", "Skeleton3D:mixamorig9_RightHandThumb2", "Skeleton3D:mixamorig9_RightHandThumb3", "Skeleton3D:mixamorig9_RightShoulder", "Skeleton3D:mixamorig9_Spine", "Skeleton3D:mixamorig9_Spine1", "Skeleton3D:mixamorig9_Spine2"]
+fadein_time = 0.1
+fadeout_time = 0.2
+
+[sub_resource type="AnimationNodeBlendTree" id="AnimationNodeBlendTree_n33db"]
+graph_offset = Vector2(-105.85953, -17.165298)
+nodes/output/position = Vector2(920, 280)
+nodes/CombatMotion/node = SubResource("AnimationNodeBlendSpace2D_fo5kd")
+nodes/CombatMotion/position = Vector2(260, 80)
+nodes/OneShot/node = SubResource("AnimationNodeOneShot_n33db")
+nodes/OneShot/position = Vector2(600, 160)
+nodes/Animation/node = SubResource("AnimationNodeAnimation_fo5kd")
+nodes/Animation/position = Vector2(240, 360)
+node_connections = [&"output", 0, &"OneShot", &"OneShot", 0, &"CombatMotion", &"OneShot", 1, &"Animation"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_djsaq"]
+animation = &"combat/Standing-idle"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_i1j1q"]
+animation = &"pistol/Pistol-idle"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_tej25"]
+animation = &"pistol/Shooting"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_xffbj"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_p21fg"]
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_7x6xs"]
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_djsaq"]
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_tej25"]
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ywgs7"]
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_fxmr2"]
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_k3avr"]
+xfade_time = 0.2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_vxeqc"]
+xfade_time = 0.2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_swgeg"]
+xfade_time = 0.2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_i125r"]
+xfade_time = 0.2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_x1kw1"]
+xfade_time = 0.1
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_2f1i8"]
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_01qf0"]
+xfade_time = 0.15
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_pdq6u"]
+xfade_time = 0.1
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_fo5kd"]
+xfade_time = 0.1
+
+[resource]
+states/BlendSpace1D/node = ExtResource("1_p21fg")
+states/BlendSpace1D/position = Vector2(145, 289)
+states/CombatBlend/node = SubResource("AnimationNodeBlendTree_n33db")
+states/CombatBlend/position = Vector2(743, 400)
+states/CombatIdle/node = SubResource("AnimationNodeAnimation_djsaq")
+states/CombatIdle/position = Vector2(145, 400)
+states/CombatMotion/node = ExtResource("3_ywgs7")
+states/CombatMotion/position = Vector2(457, 400)
+states/End/position = Vector2(904, 193)
+states/PistolIdle/node = SubResource("AnimationNodeAnimation_i1j1q")
+states/PistolIdle/position = Vector2(145, 171.64108)
+states/PistolMotion/node = ExtResource("2_ywgs7")
+states/PistolMotion/position = Vector2(457, 171.64108)
+states/Start/position = Vector2(-104, 171.64108)
+states/combat_Melee-attack/node = ExtResource("4_fxmr2")
+states/combat_Melee-attack/position = Vector2(145, 505)
+states/pistol_Shooting/node = SubResource("AnimationNodeAnimation_tej25")
+states/pistol_Shooting/position = Vector2(145, 50.993057)
+transitions = ["Start", "BlendSpace1D", SubResource("AnimationNodeStateMachineTransition_xffbj"), "CombatMotion", "CombatBlend", SubResource("AnimationNodeStateMachineTransition_p21fg"), "CombatBlend", "CombatMotion", SubResource("AnimationNodeStateMachineTransition_7x6xs"), "PistolIdle", "BlendSpace1D", SubResource("AnimationNodeStateMachineTransition_djsaq"), "BlendSpace1D", "PistolIdle", SubResource("AnimationNodeStateMachineTransition_tej25"), "PistolIdle", "PistolMotion", SubResource("AnimationNodeStateMachineTransition_ywgs7"), "PistolMotion", "PistolIdle", SubResource("AnimationNodeStateMachineTransition_fxmr2"), "BlendSpace1D", "CombatIdle", SubResource("AnimationNodeStateMachineTransition_k3avr"), "CombatIdle", "BlendSpace1D", SubResource("AnimationNodeStateMachineTransition_vxeqc"), "CombatIdle", "CombatMotion", SubResource("AnimationNodeStateMachineTransition_swgeg"), "CombatMotion", "CombatIdle", SubResource("AnimationNodeStateMachineTransition_i125r"), "combat_Melee-attack", "CombatIdle", SubResource("AnimationNodeStateMachineTransition_x1kw1"), "CombatIdle", "combat_Melee-attack", SubResource("AnimationNodeStateMachineTransition_2f1i8"), "pistol_Shooting", "PistolIdle", SubResource("AnimationNodeStateMachineTransition_01qf0"), "PistolIdle", "pistol_Shooting", SubResource("AnimationNodeStateMachineTransition_pdq6u"), "PistolMotion", "pistol_Shooting", SubResource("AnimationNodeStateMachineTransition_fo5kd")]
+graph_offset = Vector2(-217.29794, 21.240273)

@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://qbkaf80myuo4"]
+
+[ext_resource type="Script" uid="uid://ps2libyyg42m" path="res://addons/leveldot_bridge/runtime/effects/leveldot_effect.gd" id="1"]
+
+[node name="Fire" type="Node3D" unique_id=460012061]
+script = ExtResource("1")
+preset = "fire"

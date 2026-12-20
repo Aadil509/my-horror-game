@@ -1,0 +1,43 @@
+[gd_resource type="AnimationNodeStateMachine" format=3 uid="uid://cegr5ntqd73mr"]
+
+[ext_resource type="AnimationNodeBlendSpace1D" uid="uid://b7igyejlko51r" path="res://new_animation_node_blend_space_1d.tres" id="1_8hrx0"]
+[ext_resource type="AnimationNodeBlendSpace1D" uid="uid://bmgom5ws1jia3" path="res://combat/Combat_idle.tres" id="2_m71s3"]
+[ext_resource type="AnimationNodeBlendSpace2D" uid="uid://bjua32x2plg2b" path="res://combat/Combat_motion.tres" id="3_amp3b"]
+[ext_resource type="AnimationNodeAnimation" uid="uid://c5em6yaxvqtid" path="res://combat/combat_standing_melee.tres" id="4_0xhjd"]
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_xffbj"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_kh1b4"]
+xfade_time = 0.2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_wlq1f"]
+xfade_time = 0.2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_7t4y0"]
+xfade_time = 0.2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_86rat"]
+xfade_time = 0.2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_kdsik"]
+xfade_time = 0.1
+switch_mode = 2
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_sy5a3"]
+xfade_time = 0.1
+
+[resource]
+states/BlendSpace1D/node = ExtResource("1_8hrx0")
+states/BlendSpace1D/position = Vector2(145, 113)
+states/CombatIdle/node = ExtResource("2_m71s3")
+states/CombatIdle/position = Vector2(145, 229)
+states/CombatMotion/node = ExtResource("3_amp3b")
+states/CombatMotion/position = Vector2(495, 229)
+states/End/position = Vector2(836, 131)
+states/Start/position = Vector2(-109, 108)
+states/combat_Melee-attack/node = ExtResource("4_0xhjd")
+states/combat_Melee-attack/position = Vector2(145, 365)
+transitions = ["Start", "BlendSpace1D", SubResource("AnimationNodeStateMachineTransition_xffbj"), "BlendSpace1D", "CombatIdle", SubResource("AnimationNodeStateMachineTransition_kh1b4"), "CombatIdle", "BlendSpace1D", SubResource("AnimationNodeStateMachineTransition_wlq1f"), "CombatIdle", "CombatMotion", SubResource("AnimationNodeStateMachineTransition_7t4y0"), "CombatMotion", "CombatIdle", SubResource("AnimationNodeStateMachineTransition_86rat"), "combat_Melee-attack", "CombatIdle", SubResource("AnimationNodeStateMachineTransition_kdsik"), "CombatIdle", "combat_Melee-attack", SubResource("AnimationNodeStateMachineTransition_sy5a3")]
+graph_offset = Vector2(-231.08734, 74.11296)

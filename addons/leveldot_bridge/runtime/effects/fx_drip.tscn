@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://c5t645pw73xhm"]
+
+[ext_resource type="Script" uid="uid://ps2libyyg42m" path="res://addons/leveldot_bridge/runtime/effects/leveldot_effect.gd" id="1"]
+
+[node name="Water Drip" type="Node3D" unique_id=1628644965]
+script = ExtResource("1")
+preset = "drip"

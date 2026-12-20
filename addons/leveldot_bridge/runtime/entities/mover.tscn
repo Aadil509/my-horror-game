@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://d1ye5nkv0gmj3"]
+
+[ext_resource type="Script" uid="uid://ddnhfr50d2fce" path="res://addons/leveldot_bridge/runtime/entities/mover.gd" id="1"]
+
+[node name="Mover" type="Node3D" unique_id=1334781519]
+script = ExtResource("1")

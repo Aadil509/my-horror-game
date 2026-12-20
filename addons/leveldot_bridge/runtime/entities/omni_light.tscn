@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://hg3g3utfoiki"]
+
+[ext_resource type="Script" uid="uid://bxqsie00av14c" path="res://addons/leveldot_bridge/runtime/entities/omni_light.gd" id="1"]
+
+[node name="Omni Light" type="Node3D" unique_id=287142390]
+script = ExtResource("1")

@@ -1,0 +1,23 @@
+[gd_resource type="AnimationNodeBlendSpace1D" format=3 uid="uid://b7igyejlko51r"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_xffbj"]
+animation = &"Movement/walk"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_kh1b4"]
+animation = &"Movement/running"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_v8xyj"]
+animation = &"Movement/idle"
+
+[resource]
+min_space = 0.0
+max_space = 3.0
+blend_point_0/node = SubResource("AnimationNodeAnimation_xffbj")
+blend_point_0/pos = 1.5
+blend_point_0/name = &"Movement_walk"
+blend_point_1/node = SubResource("AnimationNodeAnimation_kh1b4")
+blend_point_1/pos = 3.0
+blend_point_1/name = &"Movement_running"
+blend_point_2/node = SubResource("AnimationNodeAnimation_v8xyj")
+blend_point_2/pos = 0.0
+blend_point_2/name = &"Movement_idle"
